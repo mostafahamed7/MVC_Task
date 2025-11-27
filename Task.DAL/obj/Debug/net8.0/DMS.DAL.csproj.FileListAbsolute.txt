@@ -1,0 +1,12 @@
+C:\Me\DMS_Task\Task.DAL\obj\Debug\net8.0\DMS.DAL.csproj.AssemblyReference.cache
+C:\Me\DMS_Task\Task.DAL\obj\Debug\net8.0\DMS.DAL.GeneratedMSBuildEditorConfig.editorconfig
+C:\Me\DMS_Task\Task.DAL\obj\Debug\net8.0\DMS.DAL.AssemblyInfoInputs.cache
+C:\Me\DMS_Task\Task.DAL\obj\Debug\net8.0\DMS.DAL.AssemblyInfo.cs
+C:\Me\DMS_Task\Task.DAL\obj\Debug\net8.0\DMS.DAL.csproj.CoreCompileInputs.cache
+C:\Me\DMS_Task\Task.DAL\bin\Debug\net8.0\DMS.DAL.deps.json
+C:\Me\DMS_Task\Task.DAL\bin\Debug\net8.0\DMS.DAL.dll
+C:\Me\DMS_Task\Task.DAL\bin\Debug\net8.0\DMS.DAL.pdb
+C:\Me\DMS_Task\Task.DAL\obj\Debug\net8.0\DMS.DAL.dll
+C:\Me\DMS_Task\Task.DAL\obj\Debug\net8.0\refint\DMS.DAL.dll
+C:\Me\DMS_Task\Task.DAL\obj\Debug\net8.0\DMS.DAL.pdb
+C:\Me\DMS_Task\Task.DAL\obj\Debug\net8.0\ref\DMS.DAL.dll

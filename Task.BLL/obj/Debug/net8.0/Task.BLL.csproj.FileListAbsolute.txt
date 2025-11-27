@@ -1,0 +1,15 @@
+C:\Me\DMS_Task\Task.BLL\bin\Debug\net8.0\Task.BLL.deps.json
+C:\Me\DMS_Task\Task.BLL\bin\Debug\net8.0\Task.BLL.dll
+C:\Me\DMS_Task\Task.BLL\bin\Debug\net8.0\Task.BLL.pdb
+C:\Me\DMS_Task\Task.BLL\bin\Debug\net8.0\Task.DAL.dll
+C:\Me\DMS_Task\Task.BLL\bin\Debug\net8.0\Task.DAL.pdb
+C:\Me\DMS_Task\Task.BLL\obj\Debug\net8.0\Task.BLL.csproj.AssemblyReference.cache
+C:\Me\DMS_Task\Task.BLL\obj\Debug\net8.0\Task.BLL.GeneratedMSBuildEditorConfig.editorconfig
+C:\Me\DMS_Task\Task.BLL\obj\Debug\net8.0\Task.BLL.AssemblyInfoInputs.cache
+C:\Me\DMS_Task\Task.BLL\obj\Debug\net8.0\Task.BLL.AssemblyInfo.cs
+C:\Me\DMS_Task\Task.BLL\obj\Debug\net8.0\Task.BLL.csproj.CoreCompileInputs.cache
+C:\Me\DMS_Task\Task.BLL\obj\Debug\net8.0\Task.BLL.csproj.Up2Date
+C:\Me\DMS_Task\Task.BLL\obj\Debug\net8.0\Task.BLL.dll
+C:\Me\DMS_Task\Task.BLL\obj\Debug\net8.0\refint\Task.BLL.dll
+C:\Me\DMS_Task\Task.BLL\obj\Debug\net8.0\Task.BLL.pdb
+C:\Me\DMS_Task\Task.BLL\obj\Debug\net8.0\ref\Task.BLL.dll

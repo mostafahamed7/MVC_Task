@@ -1,0 +1,100 @@
+﻿
+@model CreateAppointmentViewModel
+
+@{
+    ViewData["Title"] = "Create Appointment";
+}
+
+<h2 class="mb-4">Create Appointment</h2>
+
+@if (TempData["Success"] != null)
+{
+    <div class="alert alert-success">@TempData["Success"]</div>
+}
+
+
+<form asp-action="Create" method="post">
+    <!-- Patient Data -->
+    <div class="mb-3">
+        <label asp-for="PatientName" class="form-label">Patient Name</label>
+        <input asp-for="PatientName" class="form-control" />
+        <span asp-validation-for="PatientName" class="text-danger"></span>
+    </div>
+
+    <div class="mb-3">
+        <label asp-for="DateOfBirth" class="form-label">Date of Birth</label>
+        <input asp-for="DateOfBirth" type="date" class="form-control" />
+        <span asp-validation-for="DateOfBirth" class="text-danger"></span>
+    </div>
+
+    <div class="mb-3">
+        <label asp-for="PhoneNumber" class="form-label">Phone Number</label>
+        <input asp-for="PhoneNumber" class="form-control" />
+        <span asp-validation-for="PhoneNumber" class="text-danger"></span>
+    </div>
+
+    <!-- Appointment Data -->
+    <div class="mb-3">
+        <label asp-for="DoctorID" class="form-label">Doctor</label>
+        <select asp-for="DoctorID" class="form-select" id="doctorSelect">
+            <option value="">-- Select Doctor --</option>
+            @foreach (var doctor in Model.Doctors ?? Enumerable.Empty<DoctorDTO>())
+            {
+                <option value="@doctor.ID">@doctor.Name (@doctor.Specialization)</option>
+            }
+        </select>
+        <span asp-validation-for="DoctorID" class="text-danger"></span>
+    </div>
+
+    <div class="mb-3">
+        <label asp-for="AppointmentDate" class="form-label">Appointment Date</label>
+        <input asp-for="AppointmentDate" type="date" class="form-control" id="appointmentDate" value="@Model.AppointmentDate.ToString("yyyy-MM-dd")" />
+        <span asp-validation-for="AppointmentDate" class="text-danger"></span>
+    </div>
+
+    <!-- Available Slots -->
+    <div class="mb-3">
+        <label class="form-label">Available Slots</label>
+        <div id="timeSlotsDiv">
+            <span class="text-muted">Select doctor and date to load available slots.</span>
+        </div>
+        <span asp-validation-for="StartTime" class="text-danger"></span>
+    </div>
+    <div class="mt-4">
+        <input type="submit" value="Create Appointment" class="btn btn-primary">
+        <a asp-action="Index" class="btn btn-secondary ms-2">Back to List</a>
+    </div>
+</form>
+
+@section Scripts {
+    <partial name="_ValidationScriptsPartial" />
+
+    <script>
+                function loadSlots() {
+            var doctorId = $("#doctorSelect").val();
+            var date = $("#appointmentDate").val();
+
+            if (!doctorId || !date) return;
+
+            $.get("/Secretary/GetAvailableSlots", { doctorId: doctorId, date: date }, function (slots) {
+                var html = "";
+                if (!slots || slots.length === 0) {
+                    html = "<p class='text-danger'>No slots available for selected date.</p>";
+                } else {
+                    slots.forEach(function (slot) {
+                        html += `<div class="form-check">
+                                    <input class="form-check-input" type="radio" name="StartTime" value="${slot}" required />
+                                    <label class="form-check-label">${slot}</label>
+                                </div>`;
+                    });
+                }
+                $("#timeSlotsDiv").html(html);
+            });
+        }
+
+        $(document).ready(function () {
+            $("#doctorSelect, #appointmentDate").change(loadSlots);
+        });
+
+    </script>
+}
